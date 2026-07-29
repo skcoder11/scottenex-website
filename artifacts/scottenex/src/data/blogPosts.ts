@@ -1,0 +1,8 @@
+export const blogPosts = [
+  { title: 'Choosing a rendering strategy for a Next.js marketing site', slug: 'nextjs-rendering-strategy', category: 'Web Development', excerpt: 'The rendering decision you make on day one shapes every performance trade off that comes after it.', readTime: '6 min', date: '2026-06-12' },
+  { title: 'React Native or Flutter: how we actually decide', slug: 'react-native-vs-flutter', category: 'Mobile Apps', excerpt: 'The answer depends on three variables: team composition, performance ceiling, and design fidelity requirements.', readTime: '5 min', date: '2026-05-28' },
+  { title: 'Where agentic AI is actually ready for production', slug: 'agentic-ai-production', category: 'AI and Automation', excerpt: 'Most agentic AI demos work in a sandbox. Far fewer survive real operational constraints.', readTime: '7 min', date: '2026-05-14' },
+  { title: 'What generative engine optimization changes about content briefs', slug: 'geo-content-briefs', category: 'Digital Marketing', excerpt: 'GEO changes the structure of what you write, not just the keywords you target.', readTime: '5 min', date: '2026-04-30' },
+  { title: 'How we scope a fixed price web project without surprises', slug: 'fixed-price-scoping', category: 'Web Development', excerpt: 'Fixed price only works if the scope is written tightly enough that both sides are looking at the same project.', readTime: '4 min', date: '2026-04-15' },
+  { title: 'Scottenex is hiring: what we look for in a senior engineer', slug: 'hiring-senior-engineers', category: 'Company News', excerpt: 'Senior at Scottenex means something specific. Here is how we define it and why it matters to candidates.', readTime: '3 min', date: '2026-04-01' },
+];

@@ -1,0 +1,14 @@
+# Scottenex
+
+Scottenex is a software development and digital marketing agency. We design and build websites, mobile apps, and software platforms, then keep them visible with search and performance marketing that compounds over time. One team covers engineering and growth so clients are not handed off between agencies.
+
+## Services
+- Web Development: Marketing sites, ecommerce, and custom web platforms.
+- Mobile App Development: Native and cross-platform apps for iOS and Android.
+- Software Development: Custom frontend and backend engineering.
+- Database Solutions: Schema design, migration, and managed data stores.
+- Cloud Solutions: Architecture and managed hosting across major clouds.
+- AI Solutions: Automation, agentic systems, and applied machine learning.
+- Digital Marketing: Search, content, and paid programs built for visibility.
+
+[Sitemap](https://scottenex.com/sitemap/)

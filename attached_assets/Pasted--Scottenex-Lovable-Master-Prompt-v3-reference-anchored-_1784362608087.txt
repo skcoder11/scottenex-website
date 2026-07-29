@@ -1,0 +1,1185 @@
+# Scottenex × Lovable — Master Prompt v3 (reference anchored: Heizen voice, DD.NYC design, SJP Properties team pages)
+Created 2026-07-18, revised 2026-07-19 (v2, code anchored 3D/motion), revised
+again 2026-07-19 (v3) after feedback that the fonts, design, and effects in
+v2 were not right. v3 replaces the WebGL/3D direction entirely and rebuilds
+the design system, typography, and motion language around three concrete
+references instead. The ~80 page sitemap and content from v2 is unchanged
+per instruction — only the visual system, motion language, voice, and the
+Team page are rebuilt.
+
+REFERENCES USED (study these before writing a line of code):
+- heizen.work — voice and content reference. Confident, consultative,
+  proof led B2B copy: contrastive two line headlines, before/after
+  comparison diagrams, specific attributed testimonials, a tabbed
+  capability explorer.
+- dd.nyc — UI/UX and structure reference. High contrast black, white, and
+  one accent color. Oversized kinetic typography carries the page instead
+  of a 3D scene. Diagonal geometric cuts, a certification/press marquee,
+  tag based project cards, a big number stat row.
+- sjpproperties.com/team/ — the Team page reference, both the grid page
+  and an individual profile page. Department filter tabs above a photo
+  grid; profile pages split into a bio column and a full bleed portrait.
+
+STOP. READ THIS BEFORE PASTING ANYTHING.
+- PART A (sections 0 to 6) builds the design system, the motion engine,
+  and the Home page only. Paste Part A by itself as your first message.
+  Wait for it to finish, then open the homepage and check it against
+  section 0: does the type do the work a 3D scene used to do, does
+  scrolling feel weighted, do the panel and hover transitions feel
+  deliberate and geometric rather than a generic fade? If yes, move to
+  Part B.
+- If it still looks like a generic template, do NOT paste Part B yet.
+  Reply in the same chat instead, pointing at the exact primitive that is
+  weak and the exact code block in section 3 that defines it.
+- PART B (sections 7 to 9) is the SEO/AEO/GEO system and the full sitemap
+  with content, including the rebuilt Team page. Paste it only once Part
+  A's homepage is genuinely right. If quality drops partway through Part
+  B, reply: "Continue with the next batch in the BUILD ORDER. Do not
+  modify pages already built."
+
+=====================================================================
+PART A — THE FOUNDATION (paste this alone first)
+=====================================================================
+
+=====================================================================
+0. THE BAR — three references, what to take from each
+=====================================================================
+Do not build a generic SaaS template with soft gradients and fade in
+cards. Study these three before writing a line of code:
+
+HEIZEN (heizen.work) — voice and content:
+- Hero headline is two lines with two different jobs: line one is a
+  short, flat, declarative claim in a heavy sans. Line two is the payoff
+  or twist, set in an italic serif in the accent color. STEAL: this
+  exact typographic contrast for every page hero, not just Home.
+- A "before/after" diagram: the fragmented, generic status quo on the
+  left (disconnected icons, a low stat, muted color), Scottenex's
+  connected approach on the right (the same icons now linked, a high
+  stat, full color). STEAL: build this as a real reusable component, use
+  it on Home and the Services hub.
+- Testimonials read like real operational detail, not marketing filler —
+  specific timelines, specific numbers, a named title and company.
+  STEAL: the specificity. Every [PLACEHOLDER] testimonial in this prompt
+  should be replaced with something that specific, never generic praise.
+- A tabbed capability explorer: click a capability name, the detail
+  panel (description, outcome, small diagram) swaps without a page
+  reload. STEAL: use this pattern on the Services hub instead of a flat
+  grid.
+- A slim marquee ticker pinned above the header: press mentions,
+  certifications, a CTA, looping horizontally. STEAL: use this for
+  trust signals sitewide.
+
+DD.NYC (dd.nyc) — UI/UX and structure:
+- Near black ink on near white surfaces, ONE accent color, no gradients
+  as a background treatment. Color is a tool used sparingly (a CTA, an
+  underline, a tag), not a mood.
+- The typography IS the hero visual. An oversized, heavy, neutral grotesk
+  headline fills most of the viewport — there is no 3D object, no
+  illustration competing with it.
+- A diagonal cut corner motif: hero and section panels are clipped along
+  a diagonal line (clip-path), revealing the surface behind at an angle,
+  used as the site's one recurring geometric signature.
+- A small geometric brand mark used as a recurring motif near the
+  wordmark and at section breaks (their site uses a heart, ours is a
+  small chevron built from the Scottenex accent gradient, see section 2).
+- Portfolio cards carry multiple small tag pills (discipline + industry),
+  not a single category label.
+- A stat row: big number, small label, three or four across, used in the
+  About/agency credibility section.
+
+SJP PROPERTIES (sjpproperties.com/team/) — Team page:
+- Outer grid page: a plain, large "Our Team" heading, then a horizontal
+  row of department filter tabs (All plus each department), the active
+  tab underlined in the accent color. Below it, a grid of photo cards —
+  full bleed headshot, name and title overlaid in white text at the
+  bottom of the photo over a dark gradient scrim.
+- Inner profile page: two column split. Left column is a breadcrumb, a
+  small eyebrow role label, a large name headline, a hairline divider, a
+  row of social icons, then two to three paragraphs of bio. Right column
+  is a full bleed portrait photo, no border, no card.
+STEAL: this exact two page pattern for Team, section 8.2 below.
+
+What separates these three from a generic AI generated site: real
+typographic hierarchy doing the work other sites offload to a 3D scene or
+a stock photo; one disciplined accent color instead of decorative
+gradients everywhere; and copy that states a specific number or a named
+detail instead of a vague claim. Judge your own output against these
+three things before moving on to Part B.
+
+=====================================================================
+1. WHAT SCOTTENEX IS
+=====================================================================
+Scottenex designs and builds websites, mobile apps, and software
+platforms, then keeps them visible with search and performance marketing.
+One team covers engineering and growth so clients are not handed off
+between an agency that can design and a shop that can ship reliable code.
+Clients range from founders and SMBs to fintech, retail, and SaaS
+companies who need a site or product built and then found.
+
+THE ONE GOAL: every page drives ONE conversion — "Book a free
+consultation." Secondary actions (Get a Quote, View Our Work) exist but
+never compete with the primary CTA for visual weight.
+
+VOICE (rebuilt around Heizen's pattern): confident, consultative,
+specific. Every section leads with a flat claim, not a question or a
+scene setting sentence. Prefer a concrete number, a named technology, or
+a named platform over an abstract adjective — "React Native or Flutter,
+chosen for your performance budget" beats "we use the latest
+technology." Where a comparison is honest, make it visually ("the old
+way" versus "the Scottenex way"), not just in prose. Sentence case
+headlines. Short lines. No exclamation marks, no emoji, no hype words
+(unleash / supercharge / revolutionize / game changing are banned).
+NEVER use a hyphen character anywhere in rendered copy — headings, body
+text, labels, buttons, alt text. Rephrase instead ("full stack" not
+"full-stack", "cross platform" not "cross-platform", "ecommerce" not
+"e-commerce"). Hyphens ARE allowed in code level things the user never
+reads as prose: URL slugs, CSS classes, and HTML id attributes.
+
+=====================================================================
+2. DESIGN SYSTEM — rebuilt around DD.NYC's high contrast language
+=====================================================================
+Direction: "confident and typographic." Near black and near white carry
+every page. One accent color. No background gradients, no glassmorphism,
+no glow. Contrast and scale do the work that color used to do.
+
+TOKENS — define once as CSS variables in index.css, map into
+tailwind.config, never hard code hex values in components.
+  --ink:#0A0A0A  (true near black, used for text and full bleed dark panels)
+  --paper:#F6F5F3  (warm off white, the default page surface)
+  --surface:#FFFFFF  (pure white, used for cards sitting on --paper)
+  --line:rgba(10,10,10,0.12)  (hairline borders and dividers)
+  --muted:#6B6B68  (secondary text on light surfaces)
+  --inverse:#F6F5F3  (text on dark panels)
+  --inverse-muted:rgba(246,245,243,0.62)  (secondary text on dark panels)
+  --accent-1:#2F5BFF  --accent-2:#55B7FF
+  --accent-gradient: linear-gradient(135deg, var(--accent-1), var(--accent-2))
+No other colors. If a component seems to need a second accent hue, use
+--ink or --muted instead.
+
+TYPOGRAPHY (rebuilt to match Heizen's contrast device and DD.NYC's
+oversized grotesk)
+- Display: "General Sans" 500/600/700 (Fontshare) — every headline, nav,
+  button, the oversized hero type.
+- Accent/twist: "Instrument Serif" italic (Google Fonts) — used ONLY for
+  the second line of a contrastive hero headline and for pull quotes,
+  set in var(--accent-1). Never used for a full paragraph.
+- Body: "Inter" 400/500/600 (Google Fonts) — everything else.
+- Load General Sans from Fontshare's CDN link, Instrument Serif and Inter
+  from Google Fonts, both via <link> in index.html, font-display: swap.
+- Hero display: clamp(3rem,9vw,8rem), leading 0.95, tracking -0.02em,
+  General Sans 600/700. The italic serif twist line sits directly under
+  it at roughly 60% of the display size.
+- Section headlines: clamp(2rem,4.5vw,3.5rem), General Sans 600.
+  Body 1.05rem/1.7, Inter. Eyebrows: 0.78rem uppercase, letter-spacing
+  0.16em, accent-1, no icon or dash prefix — just the label.
+
+SIGNATURE PATTERNS (build as shared primitives in src/components/ui/:
+DiagonalPanel, ChevronMark, MarqueeBar, StatRow, CompareDiagram,
+TabExplorer, TagPill, TiltCard, MagneticButton, RevealText, BreadcrumbBar)
+- ChevronMark: a small geometric brand mark, two angled bars forming a
+  chevron, filled with --accent-gradient, roughly 28px, used next to the
+  wordmark in the header/footer and as a recurring divider between major
+  sections (a lone ChevronMark centered on a hairline rule) — this is the
+  DD.NYC "small recurring geometric mark" pattern.
+- DiagonalPanel: any full bleed section (hero, section dividers, CTA
+  bands) may be clipped along a single diagonal line using clip-path
+  (`polygon(0 0, 100% 4vw, 100% 100%, 0 calc(100% - 4vw))` or similar),
+  revealing the surface color behind it at an angle. Use on at most one
+  edge per section, never both edges (keeps it a signature, not noise).
+- MarqueeBar: a slim, full width, --ink background bar with --inverse
+  text, looping horizontally, items separated by a vertical hairline or a
+  pipe character, pauses on hover. Used for the sitewide trust/press
+  ticker (rule 5) and for logo/tech strips.
+- StatRow: 3 or 4 columns, each a large General Sans number
+  (clamp(2.2rem,5vw,3.5rem)) with a small muted label beneath, numbers
+  animate on scroll into view (rule 3f).
+- CompareDiagram: two column component, left labeled "The usual way"
+  (muted icons, disconnected, a low stat), right labeled "The Scottenex
+  way" (full color icons connected by lines, a high stat), a vertical
+  hairline divider between them. Build this once, reuse wherever a page
+  spec below calls for it.
+- TabExplorer: a horizontal list of short labels; clicking one swaps a
+  detail panel below (description, a short outcome line, optionally a
+  small line diagram) with a fast cross fade, active tab underlined in
+  accent-1. Keyboard accessible (arrow keys move focus, Enter selects).
+- TagPill: small rounded label, hairline border, used 2 to 3 per card on
+  portfolio and blog cards (discipline + industry, or category + read
+  time).
+- Cards (services, portfolio, team, blog): white surface, hairline
+  border, no shadow at rest, TiltCard hover per rule 3e.
+- Pill buttons, fully rounded. Primary = --ink fill, --inverse text (NOT
+  the accent gradient — reserve the gradient for smaller accents so it
+  stays a signal, not wallpaper). Secondary = 1px --ink border, --ink
+  text, transparent fill.
+- Sections alternate --paper → --ink (full bleed dark panel) → --paper,
+  roughly every 2 to 3 sections. Dark panels use --inverse/--inverse-muted
+  text and may use accent-1 sparingly for a single highlighted word or
+  the ChevronMark.
+
+=====================================================================
+3. THE MOTION ENGINE — typography and geometry led, no 3D/WebGL
+=====================================================================
+Install exactly: `lenis`, `gsap` (register `ScrollTrigger`, use `useGSAP`
+from `@gsap/react`). That is the entire motion stack — no three.js, no
+@react-three/fiber, no @react-three/drei. The previous version of this
+prompt specified a WebGL hero scene; it is removed. Every effect below is
+CSS transforms, clip-path, and GSAP timelines, which is both what the
+references in section 0 actually use and far more reliably built by an AI
+coding tool than a correct Three.js scene.
+
+(a) SMOOTH SCROLL + SCROLLTRIGGER WIRING — set this up first, confirm it
+    feels right before building anything else:
+    ```jsx
+    // src/App.jsx
+    import { ReactLenis, useLenis } from 'lenis/react'
+    import gsap from 'gsap'
+    import { ScrollTrigger } from 'gsap/ScrollTrigger'
+    gsap.registerPlugin(ScrollTrigger)
+
+    export default function App() {
+      useLenis(() => ScrollTrigger.update())
+      useEffect(() => { gsap.ticker.lagSmoothing(0) }, [])
+
+      return (
+        <ReactLenis root options={{ duration: 1.1, smoothWheel: true }}>
+          {/* header, routes, footer */}
+        </ReactLenis>
+      )
+    }
+    ```
+
+(b) KINETIC HEADLINE REVEAL — this replaces the 3D hero as the site's
+    signature moment. Every h1, and the CompareDiagram/StatRow headlines,
+    use a clip-path mask reveal per line, not an opacity fade:
+    ```jsx
+    // wrap each line of the headline in a div with overflow: hidden,
+    // the text itself in an inner span
+    useGSAP(() => {
+      gsap.from(lineRefs.current.map((el) => el.querySelector('.inner')), {
+        yPercent: 110,
+        duration: 1,
+        ease: 'power4.out',
+        stagger: 0.12,
+        scrollTrigger: { trigger: headingRef.current, start: 'top 85%' },
+      })
+    }, [])
+    ```
+    On Home specifically, the h1's second line (the italic serif twist,
+    rule 2) reveals 150ms after the first line finishes, slightly slower
+    (1.2s), so the contrast in rule 0/Heizen actually reads as two beats,
+    not one.
+
+(c) DIAGONAL PANEL TRANSITIONS — DiagonalPanel sections reveal on scroll
+    by animating the clip-path itself, not just opacity, so the diagonal
+    edge appears to wipe into place:
+    ```jsx
+    useGSAP(() => {
+      gsap.fromTo(panelRef.current,
+        { clipPath: 'polygon(0 0, 0 0, 0 100%, 0 100%)' },
+        {
+          clipPath: 'polygon(0 0, 100% 4vw, 100% 100%, 0 calc(100% - 4vw))',
+          duration: 1.1, ease: 'power3.inOut',
+          scrollTrigger: { trigger: panelRef.current, start: 'top 80%' },
+        }
+      )
+    }, [])
+    ```
+
+(d) COMPAREDIAGRAM AND STATROW SCRUB — the "usual way to Scottenex way"
+    diagram animates its connecting lines and the stat count up as the
+    component scrolls into view (ScrollTrigger `once: true`, not `scrub`
+    — this is a reveal, not a scroll scrubbed scene). StatRow numbers use
+    a GSAP tween on a plain number object with `onUpdate`, not Framer
+    Motion, formatted with the original suffix (+, %).
+
+(e) HOVER SYSTEM (desktop only, `matchMedia('(hover: hover) and
+    (pointer: fine)')`):
+    - TiltCard: every card in every grid tilts up to 8 degrees toward the
+      cursor (lighter than the previous version's 14 degrees — the
+      typographic system in section 2 is the star, tilt should read as a
+      subtle response, not a gimmick), GSAP `quickTo`, reset on leave.
+    - MagneticButton: every primary/secondary CTA attracts toward the
+      cursor within an 80px radius (translate up to 8px), same `quickTo`
+      pattern as the previous version.
+    - Portfolio/team/blog cards: on hover, a TagPill row or the name/role
+      overlay (Team, per section 8.2) slides up 4px and the photo
+      desaturates slightly less (from 20% grayscale to 0%) — a restrained
+      version of DD.NYC's black and white to color hover swap.
+    - No custom cursor ring in this version — DD.NYC and Heizen both use
+      the native cursor. Removing it also removes a common source of the
+      "feels broken" bugs these AI builders introduce.
+
+(f) MARQUEE, COUNTERS, PAGE TRANSITIONS: MarqueeBar loops via a CSS
+    keyframe translateX (or GSAP if the platform's CSS animation timing
+    is unreliable), pauses on `:hover`, content duplicated once in the
+    DOM for a seamless loop. StatRow counters per rule 3d. Framer Motion
+    `AnimatePresence` is still used, but ONLY for route level page
+    transitions (fade + 12px rise, 0.3s, header persistent) — every other
+    effect in this document runs on GSAP.
+
+(g) ACCESSIBILITY AND PERFORMANCE — non negotiable:
+    - `prefers-reduced-motion: reduce` collapses every primitive above to
+      its instant end state — no clip-path wipes, no tilt, no counters
+      animating, headline lines simply present. One `useReducedMotion`
+      hook, branch every primitive on it.
+    - No `backdrop-filter` on any `position: sticky` element — the
+      sticky header uses a solid --paper or --ink background instead
+      (matching DD.NYC, which does not rely on glassmorphism at all in
+      this version).
+    - Test on a mid range phone or throttled DevTools before calling any
+      page done. Clip-path animations and marquees are cheap; if
+      anything still stutters, it is almost certainly an unthrottled
+      scroll listener, not the effects themselves.
+
+=====================================================================
+4. TECH RULES — apply to EVERY page
+=====================================================================
+- React + Vite + Tailwind + shadcn (platform defaults), react-router for
+  pages, the motion engine from section 3. No three.js/@react-three
+  packages in this version.
+- PRERENDER FOR CRAWLABILITY: ship a prerendering step appropriate to
+  whatever this platform supports (a static prerender/SSG pass, or the
+  platform's built in SSR mode) so every route serves full semantic HTML
+  in the initial response, not an empty `<div id="root">`. AI crawlers
+  (GPTBot, ClaudeBot, PerplexityBot, Google-Extended) and classic search
+  bots must see real text content without executing JavaScript. If the
+  platform genuinely cannot prerender, at minimum set react-helmet-async
+  tags and the primary h1 plus its direct answer paragraph (rule 7a)
+  synchronously on first render.
+- Mobile first: design each section at 375px, enhance at md(768)/lg(1200).
+  Never scroll horizontally. Hover only effects (tilt, magnetic, marquee
+  pause) fall back automatically on touch devices — plain cards, plain
+  buttons, marquee still loops (it is not hover dependent).
+- Semantic HTML: header/main/section/footer, exactly one h1 per page,
+  ordered h2/h3. All content is real DOM text.
+- react-helmet-async on every page: unique title + meta description +
+  og:title/og:description/og:type (specified per page in Part B).
+- JSON-LD per rule 7d.
+- Accessibility: visible focus states, aria-labels on icon-only buttons,
+  skip-to-content link, tap targets >= 44px, WCAG AA contrast (--ink on
+  --paper and --inverse on --ink both pass comfortably; do not lighten
+  --muted further than specified).
+- One component per section in src/components/sections/<page>/. Shared
+  primitives in src/components/ui/. All repeated leaf pages (service tech
+  pages, portfolio categories, industries, team members) are data driven
+  from src/data/*.ts files, never hand duplicated as separate components.
+- Placeholders: where marked [PLACEHOLDER], render the literal bracketed
+  text so the owner can find and replace it. Never invent client names,
+  press mentions, awards, team member names/photos, or testimonials as
+  if real — but DO write placeholder testimonials with Heizen level
+  specificity (a plausible timeline, a plausible number) rather than
+  generic praise, per rule 0/1.
+- Logo: the real Scottenex logo file will be supplied separately and
+  dropped into src/assets/logo.svg. Until then, render a text wordmark —
+  "Scotte" in --ink (--inverse on dark panels) + "nex" in --accent-1 —
+  paired with the ChevronMark from rule 2, General Sans 700.
+
+=====================================================================
+5. GLOBAL LAYOUT (shared across all pages)
+=====================================================================
+MARQUEE BAR (rule 2, top of every page, above the header): --ink
+background, --inverse text, looping: "Book a Free Consultation" · a
+[PLACEHOLDER] press mention ("Featured in [PLACEHOLDER]") · a second CTA
+mention — three to four items, Heizen's ticker pattern.
+
+HEADER (sticky, solid --paper background per rule 3g, no blur): left —
+wordmark + ChevronMark. Center/right — nav: Home / About Us / Services
+(hover opens a mega menu, see below) / Portfolio / Blog / Careers /
+Contact Us, plus a --ink fill pill "Get a Quote" (MagneticButton). Mobile:
+wordmark + CTA + hamburger opening a full screen --ink overlay menu
+(large General Sans links in --inverse, staggered reveal per rule 3b).
+Current route's nav link underlined in accent-1.
+
+SERVICES MEGA MENU (desktop hover on "Services"): a wide --surface panel
+listing all 7 categories (Web Development, Mobile App Development,
+Software Development, Database Solutions, Cloud Solutions, AI Solutions,
+Digital Marketing) each with a one line description, 2 column grid,
+TiltCard hover. Mobile: accordion under "Services" in the overlay menu.
+
+FOOTER (--ink full bleed panel, DiagonalPanel top edge per rule 2/3):
+Col 1 wordmark + ChevronMark + "Building digital products and the
+marketing engine behind them." + email + phone. Col 2 "Company": Home,
+About Us, Team, Careers, Contact Us. Col 3 "Services": the 7 category
+links. Col 4 "Resources": Portfolio, Blog, Testimonials, Pricing, FAQs.
+Bottom row: "(c) 2026 Scottenex. All rights reserved." + Privacy Policy /
+Terms and Conditions / Sitemap links + social icons (Instagram, LinkedIn,
+Twitter, Facebook, href="#" until supplied). Newsletter signup input +
+button.
+
+CONTACT DETAILS (reuse everywhere the footer/contact block appears):
+Phone [PLACEHOLDER — phone number], Email info@scottenex.com, Location
+Ahmedabad, India.
+
+PAGE HERO PATTERN (every page except Home uses this compact variant):
+--paper surface, one DiagonalPanel edge at the bottom of the hero,
+breadcrumb bar above the eyebrow, eyebrow + h1 (kinetic reveal per rule
+3b, single line, no italic twist line — that device is reserved for
+Home and section 8 pages that explicitly call for it) + a direct answer
+paragraph (rule 7a), roughly 40vh tall.
+
+BREADCRUMB BAR: "Home / Section / Current page" as plain text links,
+--muted color, current page --ink and bold, sits directly under the
+header on every page except Home.
+
+FINAL CTA PATTERN (every page ends with this before the footer): --ink
+full bleed panel, centered, ChevronMark above the headline: "Ready to
+build something that lasts?" (General Sans, --inverse) + "Tell us about
+your project and we will map the right team and timeline." (--inverse-
+muted) + --ink on --inverse... i.e. an --inverse fill MagneticButton pill
+"Book a Free Consultation" + secondary outline pill "View Our Work" on
+Home/Services/Portfolio pages only (omit the secondary pill on Contact,
+About, Team, and leaf pages).
+
+=====================================================================
+6. HOME PAGE (/) — the last thing to build in Part A
+=====================================================================
+Meta title: "Scottenex — Software Development and Digital Marketing Agency"
+Meta description: "Scottenex designs and builds websites, apps, and
+software platforms, then keeps them visible with search and performance
+marketing that compounds over time."
+
+(a) HERO (--paper, min height roughly 90vh, one DiagonalPanel edge at the
+    bottom): eyebrow "SOFTWARE AND DIGITAL MARKETING STUDIO". H1, two
+    lines per rule 0/2/3b: line one, General Sans 700, flat declarative
+    claim — "Most agencies hand you off between design and delivery."
+    Line two, Instrument Serif italic, accent-1, the payoff — "We do not."
+    Direct answer paragraph beneath (rule 7a): "Scottenex partners with
+    founders and marketing teams to plan, build, and grow websites,
+    apps, and software platforms, then keeps them visible with search
+    and performance marketing that compounds over time." Primary
+    MagneticButton "Book a Free Consultation", secondary outline pill
+    "View Our Work". StatRow beneath: 120+ Projects shipped, 40+
+    Technologies covered, 98% Client retention.
+
+(b) THE COMPAREDIAGRAM (--paper): eyebrow "WHY ONE TEAM"; headline "The
+    usual way costs you the handoff." CompareDiagram (rule 2/3d): left
+    "The usual way" — a disconnected row of icons (Design agency /
+    Dev shop / Marketing vendor), muted, a low stat ("3 handoffs before
+    launch"). Right "The Scottenex way" — the same three disciplines
+    shown as one connected node (Design + Build + Grow), full color, a
+    high stat ("1 accountable team"). Supporting paragraph beneath:
+    "Most agencies hand you off between a build team and a marketing
+    team. We keep both under one roof, so your product and your
+    visibility grow in step, not in silos."
+
+(c) SERVICES (--ink full bleed panel): eyebrow "OUR SERVICES" (--inverse-
+    muted); headline "Everything a growing business needs, in one
+    place" (--inverse). 7 category cards on a dark surface variant
+    (--surface at low opacity or a simple hairline --inverse border, no
+    glass effect), TagPill per card (e.g. "Web" + "Ecommerce"), TiltCard
+    hover: Web Development, Mobile Apps, Software Development, AI
+    Solutions, Cloud and Database, Digital Marketing (reuse the one line
+    descriptions from the v2 prompt, they are unchanged, see section 8.3
+    in Part B for the full text).
+
+(d) HOW WE BUILD (--paper): eyebrow "HOW WE BUILD"; headline "Four
+    steps, one accountable team." A TabExplorer (rule 2/3, reused from
+    the Services hub pattern) with four tabs — Discover, Design, Build,
+    Grow — each swapping in its description: Discover — "We map goals,
+    users, and technical constraints before a line of code is written."
+    Design — "Interfaces and architecture decisions made together, not
+    in isolation." Build — "Senior engineers ship in weekly increments
+    you can see and test." Grow — "Launch is the start. SEO foundations
+    and support carry the product forward."
+
+(e) FEATURED WORK (--paper): eyebrow "FEATURED WORK"; headline "Recent
+    projects across web, app, and platform builds"; a staggered grid of
+    TiltCards, each with 2 TagPills (discipline + industry): Retail
+    commerce platform ("A headless storefront built for a multi location
+    retail brand." — tags: Web Development, Retail), Service booking app
+    ("A cross platform booking experience built with React Native." —
+    tags: App Development, Services), Logistics operations dashboard
+    ("A real time dashboard for a regional logistics operator." — tags:
+    Software, Logistics), Support automation assistant ("An agentic
+    assistant that resolves tier one support tickets." — tags: AI
+    Solutions, SaaS), Organic growth case study ("A twelve month SEO and
+    content program for a fintech brand." — tags: Digital Marketing,
+    Fintech).
+
+(f) TESTIMONIALS (--paper): eyebrow "WHAT OUR CLIENTS SAY"; headline
+    "Long term partnerships built on reliable delivery"; 3 cards styled
+    per rule 2 (white surface, hairline border, no glass). Write these
+    with Heizen level specificity even as placeholders: [PLACEHOLDER —
+    replace with a real testimonial that names a concrete result, a
+    timeline, or a number, not generic praise], attributed to
+    [PLACEHOLDER name], [PLACEHOLDER title], [PLACEHOLDER company].
+
+(g) FAQ (--paper): eyebrow "FREQUENTLY ASKED QUESTIONS"; 5 items,
+    FAQPage JSON-LD: "What services does Scottenex provide?" (web
+    development, mobile app development, custom software, cloud and
+    database solutions, AI automation, and digital marketing including
+    SEO, AEO, and GEO), "Which technologies do you work with?" (React,
+    Next.js, Vue, Flutter, Swift, Kotlin, Node.js, Python, PHP, and major
+    cloud platforms including AWS, Azure, and GCP), "How long does a
+    typical project take?" (a marketing website usually ships in three
+    to five weeks, custom apps and platforms range from six to sixteen
+    weeks depending on scope), "Do you provide support after launch?"
+    (yes, every engagement includes a support window after launch, with
+    ongoing maintenance and marketing retainers available), "How do we
+    start a project with you?" (book a free consultation and we will
+    scope your project within two business days).
+
+(h) FINAL CTA + footer (rule 5).
+
+=====================================================================
+END OF PART A. Build this, check it against section 0, then continue.
+=====================================================================
+
+
+=====================================================================
+PART B — SEO/AEO/GEO SYSTEM + FULL SITE CONTENT (paste after Part A works)
+=====================================================================
+
+=====================================================================
+7. SEO, AEO & GEO CONTENT SYSTEM — applies to every page below
+=====================================================================
+Unchanged from the previous version of this prompt — none of this is
+design or voice related, it is still correct.
+
+(a) DIRECT ANSWER OPENING: immediately under the h1 on every page, before
+    any other content, include a 40 to 70 word paragraph that directly
+    and completely answers the core question that page exists for.
+    Answer engines and AI Overviews weight a page's opening content most
+    heavily. This paragraph IS the page's lede, not a separate box, and
+    is already written into each page spec below as the direct answer
+    paragraph.
+
+(b) STRUCTURE FOR EXTRACTION: prefer numbered and bulleted lists over
+    dense paragraphs wherever content is naturally a list (inclusions,
+    process steps, FAQ answers, comparisons — the CompareDiagram counts
+    as a structured comparison and should carry `<dl>` or table
+    semantics under the hood, not just styled divs). Every leaf service
+    page's 5 item inclusion list and 4 step process strip must be real
+    `<ul>`/`<ol>` markup.
+
+(c) FAQ EVERYWHERE IT IS HONEST: every service leaf page, every category
+    hub, Pricing, and the dedicated FAQs page carry a short FAQ block (3
+    to 5 items, specified per page below) marked up with FAQPage JSON-LD.
+
+(d) STRUCTURED DATA STACK: Organization/ProfessionalService JSON-LD
+    (site wide, defined once in Home) plus, per page type: Service
+    JSON-LD on every service leaf page, BreadcrumbList on every nested
+    page, Article JSON-LD on blog posts, ItemList JSON-LD on the
+    Portfolio hub, category pages, Blog listing, and the Team grid,
+    Person JSON-LD on every team member profile page.
+
+(e) AUTHORITY SIGNALS: work a concrete number, named technology, or
+    specific claim into the first two sections of every page.
+
+(f) FRESHNESS SIGNALS: every blog post and the Pricing page render a
+    visible "last updated" date sourced from real content state, and
+    carry `dateModified` in their JSON-LD.
+
+(g) CRAWLABILITY OVER SPECTACLE: every headline, paragraph, list, and FAQ
+    answer is real semantic DOM text. The prerendering step from rule 4
+    is not optional for a site whose entire value proposition includes
+    ranking well.
+
+(h) LLMS.TXT: add a plain `public/llms.txt` (Markdown, served at
+    `/llms.txt`) summarizing what Scottenex is, linking to the sitemap
+    page, and listing the 7 service categories in one line each.
+
+(i) INTERNAL LINKING: every leaf page links back to its category hub and
+    forward to at least 2 related leaf pages.
+
+=====================================================================
+8. SITEMAP & PAGE SPECS
+=====================================================================
+
+--- 8.1 ABOUT US (/about-us/) --------------------------------------
+Meta title: "About Us — Scottenex"
+Meta description: "How Scottenex started, our mission and vision, why
+clients choose us, and the recognition our work has earned."
+- Page hero (rule 5 pattern): eyebrow "ABOUT SCOTTENEX", h1 "People who
+  build products and the visibility behind them", direct answer
+  paragraph: "Scottenex is a small, senior team that treats engineering
+  and marketing as one discipline. Every project starts with a clear
+  plan and ends with something measurable, whether that is a faster
+  site, a shipped app, or a growth curve you can point to."
+- OUR STORY (--paper, id="our-story"): two column, left = "Scottenex
+  began as a small group of developers and marketers who kept noticing
+  the same gap: agencies that could design were rarely the ones who
+  could ship reliable code, and development shops that could ship code
+  rarely understood how a site earns traffic. We built the company to
+  close that gap." Right = a StatRow in a bordered card (Founded 2019,
+  Projects delivered 120+, Industries served 15+, Team members 25+).
+- MISSION & VISION (--ink full bleed, id="mission-vision"): two cards on
+  the dark surface. Mission — "To give growing businesses the same
+  quality of engineering and marketing that larger companies take for
+  granted, delivered by a team that stays accountable from the first
+  call to years after launch." Vision — "To be the studio founders call
+  first when a product needs to be built well and found easily."
+- WHY CHOOSE US (--paper, id="why-choose-us"): 4 column grid, reveal per
+  rule 3b: One accountable team ("A single point of contact across
+  design, engineering, and marketing.") / Senior engineers only ("No
+  learning on your budget. Every build is led by an experienced
+  developer.") / Transparent timelines ("Weekly check ins and a shared
+  project board so you always know status.") / Marketing built in
+  ("Every site ships with technical SEO foundations already in place.").
+- AWARDS & RECOGNITION (--ink full bleed, id="awards"): a MarqueeBar
+  style row of [PLACEHOLDER] award/press mentions, plus 3 cards below
+  with [PLACEHOLDER] award names and dates (this is the one place the
+  ticker reappears outside the sitewide top bar, echoing DD.NYC's
+  certification marquee).
+- Final CTA + footer.
+
+--- 8.2 TEAM (/team/ and /team/:slug/) — rebuilt on the SJP Properties
+pattern, outer grid page and inner profile page ------------------------
+
+OUTER — TEAM GRID (/team/):
+Meta title: "Our Team — Scottenex"
+Meta description: "Meet the leadership, engineers, designers, and
+marketers behind Scottenex's work."
+- Simple page hero, lighter than other pages (matches SJP: a plain large
+  heading, no diagonal panel, no image): eyebrow "OUR TEAM", h1 "The
+  people behind the work", direct answer paragraph: "Scottenex is a
+  small, senior team across engineering, design, and marketing. Filter
+  by department below, or open a profile to read more."
+- DEPARTMENT FILTER TABS (directly under the hero, exact SJP pattern):
+  "All" plus five department tabs — Leadership, Engineering, Design,
+  Marketing, Client Success — active tab underlined in accent-1, filters
+  the grid below client side (no page reload, use TabExplorer's
+  interaction pattern but styled as a plain tab row, not a swapped detail
+  panel).
+- TEAM GRID: 4 column grid (2 column tablet, 1 column mobile) of team
+  cards, exact SJP pattern: full bleed photo (gradient placeholder with
+  the person's initials, per the logo/placeholder convention in rule 4,
+  since real photos are not available yet), name and title overlaid in
+  --inverse text at the bottom of the photo over a dark gradient scrim,
+  no border, no separate text area below the photo. Hover: photo
+  desaturates from 20% grayscale to 0% (rule 3e), name/title overlay
+  lifts 4px. Each card links to /team/:slug/. ItemList JSON-LD on this
+  page.
+- Seed 8 to 10 [PLACEHOLDER] entries across the five departments (at
+  least one Leadership entry, at least two Engineering).
+- Final CTA + footer.
+
+INNER — TEAM MEMBER PROFILE TEMPLATE (/team/:slug/), build ONCE, feed
+from src/data/team.ts:
+- Breadcrumb: Team • <Name>.
+- Exact SJP two column split, no page hero pattern from rule 5 here (this
+  page intentionally breaks that pattern, matching the reference): LEFT
+  column (roughly 55% width) — small eyebrow role label ("[PLACEHOLDER
+  role]"), large name headline ("[PLACEHOLDER name]", General Sans 600,
+  matching the H1 scale used elsewhere), a hairline divider, a row of
+  social icons (LinkedIn at minimum, href="#" until supplied), then two
+  to three paragraphs of [PLACEHOLDER] bio text. RIGHT column (roughly
+  45% width) — a full bleed portrait, no card, no border, no rounding
+  (gradient placeholder with initials until real photos exist).
+- Below the split (light section): "More from [Department]" — a row of
+  2 to 3 TiltCards for other team members in the same department.
+- Final CTA + footer. Person JSON-LD (name, jobTitle, worksFor
+  Scottenex) + BreadcrumbList JSON-LD.
+
+Data table (name / slug / department / role — all names are
+[PLACEHOLDER], only the department and role pattern is real):
+| Name | Slug | Department | Role |
+|---|---|---|---|
+| [PLACEHOLDER] | team-lead-one | Leadership | Founder and Chief Executive |
+| [PLACEHOLDER] | team-lead-two | Leadership | Head of Engineering |
+| [PLACEHOLDER] | team-eng-one | Engineering | Senior Full Stack Engineer |
+| [PLACEHOLDER] | team-eng-two | Engineering | Mobile Engineering Lead |
+| [PLACEHOLDER] | team-eng-three | Engineering | Cloud and DevOps Engineer |
+| [PLACEHOLDER] | team-design-one | Design | Senior Product Designer |
+| [PLACEHOLDER] | team-marketing-one | Marketing | Head of Growth Marketing |
+| [PLACEHOLDER] | team-marketing-two | Marketing | SEO and Content Lead |
+| [PLACEHOLDER] | team-success-one | Client Success | Client Success Manager |
+
+--- 8.3 SERVICES HUB (/services/) — rebuilt with the TabExplorer -------
+Meta title: "Services — Scottenex"
+Meta description: "Explore Scottenex service lines: web development,
+mobile app development, software development, database solutions, cloud
+solutions, AI solutions, and digital marketing."
+- Page hero: h1 "Seven service lines, one accountable team", direct
+  answer paragraph: "Scottenex offers seven connected service lines,
+  from web and mobile development to cloud infrastructure, AI solutions,
+  and digital marketing. Every engagement starts with a scoped plan so
+  you know exactly what gets delivered and when."
+- TabExplorer (rule 0/2/3, the Heizen "six capabilities" pattern applied
+  to all 7 categories): a horizontal tab row of the 7 category names;
+  selecting one swaps a detail panel with the category's description,
+  its sub service list as TagPills, and a "View category" link. Default
+  selected: Web Development.
+  Web Development ("Marketing sites, ecommerce, and custom web
+  platforms." — WordPress, Wix, Webflow, Shopify, Framer, Magento,
+  WooCommerce) / Mobile App Development ("Native and cross platform apps
+  for iOS and Android." — React Native, Flutter, Dart, Swift, Java,
+  Kotlin) / Software Development ("Custom frontend and backend
+  engineering." — HTML, CSS, TypeScript, React, Next.js, Angular,
+  Tailwind, Bootstrap, Laravel, Django/Flask/FastAPI, Node.js, Spring
+  Boot) / Database Solutions ("Schema design, migration, and managed
+  data stores." — MySQL, PostgreSQL, MongoDB, Firebase, Redis, MariaDB)
+  / Cloud Solutions ("Architecture and managed hosting across major
+  clouds." — AWS, Microsoft Azure, Google Cloud Platform, DigitalOcean)
+  / AI Solutions ("Automation, agentic systems, and applied machine
+  learning." — AI workflow automation, agentic AI, generative AI, data
+  science, machine learning, LangChain, blockchain) / Digital Marketing
+  ("Search, content, and paid programs built for visibility in classic
+  and AI search." — SEO, AIO, GEO, AEO, content marketing, social media
+  marketing, PPC management).
+- On mobile, the TabExplorer becomes a stacked accordion (tap a category
+  to expand its panel in place), not a horizontal scroll of tabs.
+- Final CTA + footer.
+
+--- 8.4 WEB DEVELOPMENT (/services/web-development/) -----------------
+Meta title: "Web Development Services — Scottenex"
+Meta description: "Scottenex builds websites on WordPress, Wix, Webflow,
+Shopify, Framer, Magento, and WooCommerce, matched to your goals, budget,
+and team."
+- Page hero: h1 "Websites built on the right platform, not just a
+  familiar one", direct answer paragraph: "Scottenex builds websites on
+  WordPress, Wix, Webflow, Shopify, Framer, Magento, and WooCommerce. We
+  choose the platform based on your content needs, catalog size, and
+  team, then build it clean, fast, and easy to maintain."
+- Platform grid: 7 TiltCards linking to leaf pages, TagPill per card
+  (e.g. "CMS", "Commerce").
+- 3 column feature strip (--ink panel): "Two to five week timelines" /
+  "SEO built in from day one" / "Content you can edit yourself".
+- Final CTA + footer.
+
+--- 8.5 WEB DEVELOPMENT LEAF TEMPLATE (/services/web-development/:slug/)
+build ONCE, feed from src/data/webDevPlatforms.ts ---------------------
+Layout: breadcrumb Home / Services / Web Development / <Name>. Split hero
+(--paper): left = eyebrow "<NAME> DEVELOPMENT", h1 "<headline>", direct
+answer paragraph "<intro>", MagneticButton "Book a Free Consultation" +
+secondary "Back to Web Development". Right = bordered card "What is
+included" with the 5 inclusion bullets as a real `<ul>`, check icon each
+(no glass effect, per rule 2). Below (--ink panel): 4 step process strip
+as an `<ol>` — Discovery / Design and build / Content and QA / Launch and
+support. Below that (--paper): 2 column "Who this is for" paragraph +
+"How this fits" mini grid linking to 2 related platform pages + 3 item
+FAQ accordion with FAQPage JSON-LD. Final CTA + footer. Service JSON-LD +
+BreadcrumbList JSON-LD per page.
+
+| Name | Slug | Headline | Intro |
+|---|---|---|---|
+| WordPress | wordpress | WordPress sites your team can actually manage | We build custom WordPress themes and plugins rather than stacking page builders, so your site stays fast, secure, and easy to hand off to an editorial team. |
+| Wix | wix | Fast, polished sites your team can run solo | For teams without an inhouse developer, we design and build on Wix so day to day edits never need to come back to us. |
+| Webflow | webflow | Design led sites with motion that feels custom | We build on Webflow when the brand needs precise, hand tuned animation and layout control without a full custom stack. |
+| Shopify | shopify | Storefronts built to convert, not just launch | From theme customization to checkout optimization, we build Shopify stores around your catalog and margins, not a generic template. |
+| Framer | framer | Interactive sites for launches and portfolios | Framer lets us ship motion rich, highly visual sites fast, ideal for product launches, portfolios, and campaign microsites. |
+| Magento | magento | Enterprise commerce for complex catalogs | For large catalogs with tiered pricing and inventory complexity, we build and maintain Magento storefronts that scale. |
+| WooCommerce | woocommerce | Commerce built on the CMS you already know | WooCommerce puts your store and your content on one WordPress install, ideal for content driven brands that also sell. |
+
+(5 inclusion bullets, reuse for every platform, adapt the noun: "Custom
+theme/store built to your design", "Editorial friendly content blocks"
+(or "Catalog structure built around how you sell" for Shopify/Magento/
+WooCommerce), "Core and plugin security hardening", "Technical SEO setup
+and sitemap", "Speed optimization and caching".)
+
+--- 8.6 MOBILE APP DEVELOPMENT (/services/mobile-app-development/) ----
+Meta title: "Mobile App Development Services — Scottenex"
+Meta description: "Native and cross platform mobile apps built with React
+Native, Flutter, Swift, Kotlin, and more."
+- Page hero: h1 "Apps built for the platform your users are actually on",
+  direct answer paragraph: "Scottenex builds native and cross platform
+  mobile apps with React Native, Flutter, Swift, Java, and Kotlin. We
+  choose native or cross platform based on performance needs and budget,
+  then build with the same senior engineering standard as our web work."
+- 6 stack TiltCards linking to leaf pages.
+- 3 column feature strip (--ink panel): "One codebase, two platforms" /
+  "Built for app store review" / "Analytics from day one".
+- Final CTA + footer.
+
+--- 8.7 MOBILE APP LEAF TEMPLATE (/services/mobile-app-development/:slug/)
+build ONCE, feed from src/data/mobileStacks.ts, same layout pattern as 8.5
+------------------------------------------------------------------------
+| Name | Slug | Headline | Intro |
+|---|---|---|---|
+| React Native | react-native | One codebase, native feel on iOS and Android | We build with React Native when speed to launch and shared logic across platforms matter most, without giving up native performance. |
+| Flutter | flutter | Pixel consistent apps across every device | Flutter gives us one codebase and full control over every pixel, ideal for brand heavy apps that need to look identical everywhere. |
+| Dart | dart | The language behind fast, reliable Flutter apps | Our Flutter team writes clean, typed Dart so your app stays maintainable as features grow. |
+| Swift | swift | Native iOS apps that feel like Apple built them | For iOS first products, we build in Swift to get full access to platform features and the smoothest possible experience. |
+| Android and Java | android-java | Native Android apps built for scale | We build native Android apps in Java where deep platform integration or legacy compatibility matters. |
+| Kotlin | kotlin | Modern native Android development | Kotlin is our default for new native Android builds, giving you safer, more concise code than Java alone. |
+
+--- 8.8 SOFTWARE DEVELOPMENT (/services/software-development/) --------
+Meta title: "Software Development Services — Scottenex"
+Meta description: "Custom frontend and backend engineering for platforms,
+internal tools, and products."
+- Page hero: h1 "Interfaces and systems built to feel instant", direct
+  answer paragraph: "Scottenex provides custom frontend and backend
+  software development, from marketing sites to complex application
+  dashboards and the APIs behind them."
+- Two sub category cards (large TiltCards): Frontend Development and
+  Backend Development, each linking to its own hub below.
+- Final CTA + footer.
+
+--- 8.9 FRONTEND DEVELOPMENT (/services/software-development/frontend/)
+Meta title: "Frontend Development Services — Scottenex"
+Meta description: "Frontend engineering in HTML, CSS, TypeScript, React,
+Next.js, Angular, Tailwind CSS, and Bootstrap."
+- Page hero: h1 "Interfaces built to feel instant", direct answer
+  paragraph: "We build interfaces with the frameworks that fit your
+  product, from marketing sites to complex application dashboards,
+  using HTML, CSS, TypeScript, React, Next.js, Angular, Tailwind CSS, and
+  Bootstrap."
+- 9 tech TiltCards linking to leaf pages (staggered grid).
+- Final CTA + footer.
+
+--- 8.10 FRONTEND LEAF TEMPLATE (/services/software-development/frontend/:slug/)
+build ONCE, feed from src/data/frontendTech.ts, same layout pattern as 8.5
+----------------------------------------------------------------------
+| Name | Slug | Headline | Intro |
+|---|---|---|---|
+| HTML | html | Solid markup as the foundation of every build | Every project starts with clean, semantic HTML, the foundation accessibility and SEO both depend on. |
+| CSS | css | Styling systems that scale with your product | We build design systems in modern CSS, Grid and custom properties, not fragile utility soup. |
+| Java | java | Frontend and enterprise interfaces built in Java | For enterprise environments already standardized on Java, we build consistent, maintainable interface layers. |
+| TypeScript | typescript | Typed code that catches bugs before your users do | TypeScript is our default across every serious frontend build, catching entire classes of bugs before deployment. |
+| ReactJS | reactjs | Component built interfaces that scale with your team | React is our most used framework, ideal for interactive products with a growing feature set. |
+| Next.js | nextjs | Fast, SEO ready React applications | We reach for Next.js when a React product also needs strong search performance and server rendering. |
+| AngularJS | angularjs | Structured frontend architecture for large teams | For large enterprise teams that need enforced structure, we build and maintain Angular applications. |
+| Tailwind CSS | tailwind-css | Consistent design systems, shipped faster | Tailwind lets us build and maintain a design system directly in markup without fighting a separate stylesheet. |
+| Bootstrap | bootstrap | Reliable, fast to ship interface foundations | For projects on a tighter timeline, Bootstrap gives us a proven component base to customize quickly. |
+
+--- 8.11 BACKEND DEVELOPMENT (/services/software-development/backend/)
+Meta title: "Backend Development Services — Scottenex"
+Meta description: "Backend engineering in PHP/Laravel, Python, Node.js,
+and Java/Spring Boot."
+- Page hero: h1 "Systems built to stay up and stay fast", direct answer
+  paragraph: "We build APIs and backend systems in PHP with Laravel,
+  Python with Django, Flask, or FastAPI, Node.js, and Java with Spring
+  Boot, chosen to fit your team's stack and your product's scale."
+- 4 tech TiltCards linking to leaf pages.
+- Final CTA + footer.
+
+--- 8.12 BACKEND LEAF TEMPLATE (/services/software-development/backend/:slug/)
+build ONCE, feed from src/data/backendTech.ts, same layout pattern as 8.5
+----------------------------------------------------------------------
+| Name | Slug | Headline | Intro |
+|---|---|---|---|
+| PHP and Laravel | php-laravel | Mature, well supported backend systems | Laravel gives us a fast, well documented path to a secure backend, ideal for content and commerce platforms. |
+| Python (Django, Flask, FastAPI) | python-django-flask-fastapi | The right Python framework for your workload | We pick Django, Flask, or FastAPI based on whether you need a full framework, a light API, or async performance. |
+| Node.js | nodejs | JavaScript across your entire stack | Node.js lets your frontend and backend teams share one language and one set of conventions. |
+| Java and Spring Boot | java-springboot | Enterprise grade backend systems that scale | Spring Boot is our choice for backend systems that need to meet strict enterprise reliability and security standards. |
+
+--- 8.13 DATABASE SOLUTIONS (/services/database-solutions/) -----------
+Meta title: "Database Solutions — Scottenex"
+Meta description: "Schema design, migration, and managed database
+infrastructure across MySQL, PostgreSQL, MongoDB, and more."
+- Page hero: h1 "Data infrastructure that matches how your product
+  actually reads and writes", direct answer paragraph: "Scottenex designs
+  and manages database infrastructure across MySQL, PostgreSQL, MongoDB,
+  Firebase, Redis, and MariaDB, matched to your product's read and write
+  patterns, not a default choice."
+- 6 TiltCards linking to leaf pages.
+- Final CTA + footer.
+
+--- 8.14 DATABASE LEAF TEMPLATE (/services/database-solutions/:slug/)
+build ONCE, feed from src/data/databases.ts, same layout pattern as 8.5
+----------------------------------------------------------------------
+| Name | Slug | Headline | Intro |
+|---|---|---|---|
+| MySQL | mysql | The reliable default for relational data | MySQL remains our default relational database for most web and commerce platforms, well understood and well supported. |
+| PostgreSQL | postgresql | Advanced relational features for complex data | We reach for PostgreSQL when a product needs advanced querying, strict data integrity, or complex relationships. |
+| MongoDB | mongodb | Flexible schemas for fast moving products | MongoDB fits products where the data shape changes often, letting the schema evolve alongside the product. |
+| Firebase | firebase | Managed backend infrastructure for fast launches | Firebase gives early stage products a managed database, auth, and hosting stack without building infrastructure from scratch. |
+| Redis | redis | Caching and speed for high traffic systems | We add Redis where response time and high concurrency matter most, as a cache layer or session store. |
+| MariaDB | mariadb | An open, MySQL compatible alternative | MariaDB fits teams that want MySQL compatibility with a fully open source, community driven roadmap. |
+
+--- 8.15 CLOUD SOLUTIONS (/services/cloud-solutions/) ------------------
+Meta title: "Cloud Solutions — Scottenex"
+Meta description: "Cloud architecture and managed hosting across AWS,
+Microsoft Azure, Google Cloud Platform, and DigitalOcean."
+- Page hero: h1 "Infrastructure planned before it is needed, not after
+  it breaks", direct answer paragraph: "Scottenex plans and manages cloud
+  infrastructure across AWS, Microsoft Azure, Google Cloud Platform, and
+  DigitalOcean, sized correctly for your traffic rather than over
+  provisioned by default."
+- 5 TiltCards linking to leaf pages (Cloud Architecture first, it is a
+  planning service, not a vendor).
+- Final CTA + footer.
+
+--- 8.16 CLOUD LEAF TEMPLATE (/services/cloud-solutions/:slug/)
+build ONCE, feed from src/data/cloud.ts, same layout pattern as 8.5
+----------------------------------------------------------------------
+| Name | Slug | Headline | Intro |
+|---|---|---|---|
+| Cloud Architecture | cloud-architecture | Infrastructure planning before a single server is provisioned | We map cost, scale, and reliability requirements before recommending a provider or a topology. |
+| AWS | aws | Deep AWS experience across compute, storage, and networking | We design and manage AWS environments sized correctly for your traffic, not over provisioned by default. |
+| Microsoft Azure | azure | Cloud infrastructure for Microsoft aligned teams | For teams already standardized on Microsoft tooling, we build and manage Azure environments end to end. |
+| Google Cloud Platform | gcp | Cloud infrastructure built for data and AI workloads | GCP is our recommendation when a product leans heavily on data pipelines or machine learning workloads. |
+| DigitalOcean | digitalocean | Simple, predictable infrastructure for growing teams | DigitalOcean fits teams that want cloud infrastructure without the complexity overhead of a hyperscaler. |
+
+--- 8.17 AI SOLUTIONS (/services/ai-solutions/) ------------------------
+Meta title: "AI Solutions — Scottenex"
+Meta description: "AI workflow automation, agentic AI, generative AI, and
+applied machine learning built into your product."
+- Page hero: h1 "Automation and applied AI built into how you already
+  work", direct answer paragraph: "Scottenex builds AI workflow
+  automation, agentic AI systems, generative AI features, and applied
+  machine learning models scoped to a specific business outcome, not a
+  general purpose experiment."
+- CompareDiagram (rule 2/0, reused from Home): left "The usual AI
+  pitch" (generic, bolted onto existing tools, low adoption), right "The
+  Scottenex approach" (mapped to your actual workflow first, then built,
+  high adoption) — this is the same component from Home, applied here
+  because AI Solutions is the page most likely to face this exact
+  skepticism, matching how Heizen uses this diagram for its own AI
+  positioning.
+- 7 sub service TiltCards, TagPill per card.
+- Final CTA + footer.
+
+--- 8.18 AI SOLUTIONS LEAF TEMPLATE (/services/ai-solutions/:slug/)
+build ONCE, feed from src/data/aiSolutions.ts, same layout pattern as 8.5
+----------------------------------------------------------------------
+| Name | Slug | Headline | Intro |
+|---|---|---|---|
+| AI Workflow Automation | ai-workflow-automation | Remove the manual steps slowing your team down | We map repetitive operational work and automate it with AI powered workflows connected to your existing tools. |
+| Agentic AI | agentic-ai | Systems that take action, not just answer questions | We build agentic systems that complete multi step tasks autonomously within guardrails you define. |
+| Generative AI | generative-ai | Generative features built into your product | From content generation to summarization, we integrate generative AI where it genuinely improves the product. |
+| Data Science | data-science | Turning your data into decisions | We build the pipelines and models that turn raw operational data into decisions your team can act on. |
+| Machine Learning | machine-learning | Models built for a specific business outcome | We build machine learning models scoped to one measurable outcome, not a general purpose experiment. |
+| LangChain | langchain | Applications built on large language models | We use LangChain to build applications that chain reasoning, retrieval, and tools around large language models. |
+| Blockchain | blockchain | Applications built on distributed ledger technology | For products that need verifiable, decentralized records, we design and build on blockchain infrastructure. |
+
+--- 8.19 DIGITAL MARKETING (/services/digital-marketing/) --------------
+Meta title: "Digital Marketing Services — Scottenex"
+Meta description: "SEO, AEO, GEO, content, social, and paid media built to
+grow visibility across classic and AI search."
+- Page hero: h1 "Visibility built to compound, not rent", direct answer
+  paragraph: "Scottenex runs SEO, AEO, GEO, content, social, and paid
+  media programs built for visibility in classic search engines and AI
+  answers alike, measured on pipeline, not just traffic."
+- 7 TiltCards linking to leaf pages.
+- Final CTA + footer.
+
+--- 8.20 DIGITAL MARKETING LEAF TEMPLATE (/services/digital-marketing/:slug/)
+build ONCE, feed from src/data/digitalMarketing.ts, same layout pattern as 8.5
+----------------------------------------------------------------------
+| Name | Slug | Headline | Intro |
+|---|---|---|---|
+| SEO | seo | Ranking higher and staying there | We build technical, content, and authority signals together so rankings hold, not just spike. |
+| AIO | aio | Showing up inside AI generated answers | We optimize content structure and authority so AI Overviews and similar features surface your business. |
+| GEO | geo | Getting cited by ChatGPT and Perplexity | Generative engine optimization structures your content so AI assistants cite and recommend you directly. |
+| AEO | aeo | Becoming the answer, not just a link | We structure content around the exact questions your buyers ask, built to be the direct answer. |
+| Content Marketing | content-marketing | Content built to compound, not expire | We build content programs around topics that keep earning search visibility long after publishing. |
+| Social Media Marketing | social-media-marketing | Presence where your buyers already scroll | We build a social presence and content cadence matched to where your specific audience spends time. |
+| PPC Management | ppc-management | Every ad dollar tracked to a result | We manage paid campaigns with full funnel tracking, so spend is judged on pipeline, not clicks. |
+
+--- 8.21 PORTFOLIO HUB (/portfolio/) -----------------------------------
+Meta title: "Portfolio — Scottenex"
+Meta description: "Explore Scottenex projects across web development,
+app development, software, AI automation, and digital marketing."
+- Page hero: h1 "Projects across web, app, and platform builds", direct
+  answer paragraph: "Scottenex's portfolio spans web development, app
+  development, custom software, AI automation, and digital marketing
+  case studies for clients across retail, logistics, fintech, and SaaS."
+- 5 category TiltCards, each linking to its category page.
+- Staggered grid of 8 to 10 [PLACEHOLDER] project cards across all
+  categories (DD.NYC tag pattern: each card carries 2 TagPills,
+  discipline + industry), filterable by category via pill tabs above the
+  grid (reuse the department filter tab pattern from Team, rule 8.2).
+- Final CTA + footer.
+
+--- 8.22 PORTFOLIO CATEGORY TEMPLATE (/portfolio/:category/)
+build ONCE, feed from src/data/portfolioCategories.ts, 5 rows ---------
+Layout: page hero (eyebrow = category name, h1 = category headline,
+direct answer sentence "Selected [category] projects delivered by
+Scottenex."), then a TiltCard grid of [PLACEHOLDER] project cards (3 to 6
+per category, cover as a solid --ink or --paper placeholder block, not a
+gradient, + project name + one line + 2 TagPills), each opening a
+lightbox modal (scale/fade in) with a longer [PLACEHOLDER] case study
+paragraph, tech stack tags, and a "View live" [PLACEHOLDER] link.
+ItemList JSON-LD. Final CTA + footer.
+
+| Category | Slug | Headline |
+|---|---|---|
+| Web Development Projects | web-development | Websites built to load fast and convert |
+| App Development Projects | app-development | Apps built for real daily use |
+| Software Projects | software-development | Platforms built to handle real scale |
+| AI & Automation Projects | ai-solutions | Automation that removed real manual work |
+| Digital Marketing Case Studies | digital-marketing | Growth programs measured on pipeline |
+
+--- 8.23 INDUSTRIES (/industries/) -------------------------------------
+Meta title: "Industries — Scottenex"
+Meta description: "How Scottenex builds for ecommerce, real estate,
+healthcare, fintech, jewellery, and startups."
+- Page hero: h1 "Built with the constraints of your industry in mind",
+  direct answer paragraph: "Scottenex builds for ecommerce and retail,
+  real estate, healthcare, fintech, jewellery and luxury brands, and
+  startups and SaaS, each with the specific technical and compliance
+  constraints that industry carries."
+- 6 TiltCards (staggered grid) linking to id anchors below (single page
+  with in page anchors is fine; use full routes only if the platform's
+  routing makes anchors awkward).
+
+| Industry | Slug | Headline | Paragraph |
+|---|---|---|---|
+| Ecommerce & Retail | ecommerce-retail | Storefronts built for conversion and scale | We build commerce platforms that handle real catalog complexity, seasonal traffic, and checkout performance. |
+| Real Estate | real-estate | Listings sites and tools built for how buyers search | From listing platforms to internal tools, we build for the specific way real estate buyers and agents work. |
+| Healthcare | healthcare | Sites and platforms built around trust and clarity | We build healthcare sites and portals with the accessibility and clarity the sector requires. |
+| Fintech | fintech | Products built for accuracy and trust | We build fintech products where data accuracy, security, and clear UI are not optional. |
+| Jewellery & Luxury Brands | jewellery-luxury | Storefronts that carry the weight of the brand | We build commerce and marketing sites for luxury and jewellery brands where visual craft matters as much as speed. |
+| Startups & SaaS | startups-saas | Products built to move at founder speed | We build MVPs and early product iterations fast, without locking you into throwaway architecture. |
+
+- Final CTA + footer.
+
+--- 8.24 BLOG (/blog/) --------------------------------------------------
+Meta title: "Blog — Scottenex"
+Meta description: "Insights on web development, mobile apps, AI and
+automation, digital marketing, and company news from Scottenex."
+- Page hero: h1 "Notes on building and growing digital products", direct
+  answer paragraph: "The Scottenex blog covers web development, mobile
+  apps, AI and automation, digital marketing, and company news, written
+  by the team that does the work."
+- Category filter pills (client side, not separate routes, same tab
+  pattern as Team/Portfolio): Web Development, Mobile Apps, AI &
+  Automation, Digital Marketing, Company News.
+- Staggered grid of blog cards (TiltCard), cover as a solid --paper or
+  --ink placeholder block, category TagPill, title, one line excerpt,
+  read time, visible date. ItemList JSON-LD. Seed with 6 [PLACEHOLDER]
+  posts, at least one per category:
+  1. "Choosing a rendering strategy for a Next.js marketing site" (Web
+     Development)
+  2. "React Native or Flutter: how we actually decide" (Mobile Apps)
+  3. "Where agentic AI is actually ready for production" (AI & Automation)
+  4. "What generative engine optimization changes about content briefs"
+     (Digital Marketing)
+  5. "How we scope a fixed price web project without surprises" (Web
+     Development)
+  6. "Scottenex is hiring: what we look for in a senior engineer"
+     (Company News)
+- Final CTA + footer.
+
+--- 8.25 BLOG POST TEMPLATE (/blog/:slug/) -----------------------------
+Layout: breadcrumb Home / Blog / <Title>. Compact hero with category
+TagPill + title + [PLACEHOLDER] author/date row + visible "last updated"
+date (rule 7f). Direct answer paragraph opens the article body (rule
+7a), `<ul>`/`<ol>` used wherever the content is naturally a list (rule
+7b). Single column article body, max-w-2xl, [PLACEHOLDER — full article
+content] beyond the opening paragraph. Related posts strip (3 TiltCards)
+at the end before final CTA. BreadcrumbList + Article JSON-LD
+(dateModified populated).
+
+--- 8.26 CAREERS (/careers/) --------------------------------------------
+Meta title: "Careers — Scottenex"
+Meta description: "Open roles, life at Scottenex, and internship
+opportunities."
+- Page hero: h1 "Build alongside people who care about the craft", direct
+  answer paragraph: "Scottenex hires senior engineers, designers, and
+  marketers, and also runs an internship track. Open roles and what it
+  is like to work here are both below."
+- OPEN POSITIONS (--paper, id="open-positions"): list of 3 to 5
+  [PLACEHOLDER] role cards (title, department TagPill, location, "View
+  role" link opening a [PLACEHOLDER] description in a modal), TiltCard
+  rows.
+- LIFE AT SCOTTENEX (--ink full bleed, id="life-at-scottenex"): 3 column
+  grid of culture points: "Senior led, low ego" / "Real ownership on real
+  projects" / "Remote friendly, async by default" (genuine supporting
+  sentence each, not placeholders).
+- INTERNSHIPS (--paper, id="internships"): short paragraph + a single
+  TiltCard "Apply for an internship" pointing to the contact form with a
+  prefilled subject.
+- Final CTA + footer.
+
+--- 8.27 TESTIMONIALS / CLIENTS (/testimonials/) -------------------------
+Meta title: "Testimonials — Scottenex"
+Meta description: "What clients say about working with Scottenex."
+- Page hero: h1 "What it is like to work with us", direct answer
+  paragraph: "Clients choose Scottenex for clear communication, senior
+  engineering, and marketing that is built in from the start, not bolted
+  on after launch. Read what they say below."
+- Staggered grid of 6 to 8 [PLACEHOLDER] testimonial cards (quote, name,
+  title, company, small logo placeholder), written with Heizen level
+  specificity per rule 0/1/6f, larger and more detailed version of the
+  Home testimonials section.
+- MarqueeBar of [PLACEHOLDER] client logo wordmarks beneath the hero.
+- Final CTA + footer.
+
+--- 8.28 PRICING / GET A QUOTE (/pricing/) -------------------------------
+Meta title: "Pricing — Scottenex"
+Meta description: "Clear engagement types for web, app, software, and
+marketing projects with Scottenex."
+- Page hero: h1 "Clear scope before we start", direct answer paragraph:
+  "Every Scottenex project starts with a scoped estimate, not an hourly
+  guess. Three engagement types cover most projects: project based work,
+  a growth retainer, and enterprise engagements." Visible "last updated"
+  date (rule 7f).
+- Three engagement cards (middle elevated with a --ink border and a
+  "most chosen" TagPill):
+  1 "Project Based" — [PLACEHOLDER — starting price] — "A single scoped
+    build: a website, an app, or a platform, priced before we start." 5
+    [PLACEHOLDER] inclusion bullets as a real `<ul>`.
+  2 "Growth Retainer" — [PLACEHOLDER — price]/mo — "Ongoing development
+    plus marketing, run as one connected program." 6 [PLACEHOLDER]
+    bullets.
+  3 "Enterprise" — [PLACEHOLDER — custom pricing] — "Dedicated team,
+    custom scope, for platforms at real scale." 6 [PLACEHOLDER] bullets.
+- Note under cards: "Prices shown are placeholders. Every quote is scoped
+  to your specific project on a free call."
+- FAQ (FAQPage JSON-LD): "How is a project priced?" (against a written
+  scope agreed before work starts, not open ended hours), "Do you work
+  hourly?" (no, fixed scope for project work, a flat monthly rate for
+  retainers), "What is included in a quote?" (deliverables, timeline, and
+  what happens if scope changes mid project).
+- Final CTA (headline swapped to "Get a Quote") + footer.
+
+--- 8.29 CONTACT US (/contact-us/) ---------------------------------------
+Meta title: "Contact Us — Scottenex"
+Meta description: "Get in touch with Scottenex. Book a free consultation,
+find our office location, or send a message about your project."
+- Page hero: h1 "Tell us about your project", direct answer paragraph:
+  "Share a few details below and Scottenex will get back to you within
+  one business day with next steps, or book a free consultation directly
+  on our calendar."
+- CONTACT FORM (bordered card, no glass effect): Full name / Email /
+  Phone / Service dropdown / Budget dropdown / Project details textarea /
+  Send Message button (submit handler shows an inline confirmation, no
+  real backend wired yet).
+- OFFICE LOCATION card, DIRECT CONTACT card (rule 5 contact details), and
+  a --ink "Book a Free Consultation" panel with a [PLACEHOLDER] calendar
+  link.
+- No final CTA band on this page (the form is already the CTA), footer
+  only.
+
+--- 8.30 FOOTER LEGAL PAGES ----------------------------------------------
+PRIVACY POLICY (/privacy-policy/), TERMS AND CONDITIONS
+(/terms-and-conditions/): simple --paper layout, breadcrumb, h1, single
+column max-w-2xl body, [PLACEHOLDER — insert real legal copy] as the
+entire body text for both, standard kinetic reveal on the heading only,
+no other motion.
+
+SITEMAP (/sitemap/): simple --paper layout listing every route in this
+document as a nested link list, grouped by section matching section 8
+above, utility page, no motion effects.
+
+FAQS (/faqs/): page hero "Answers to the questions we hear most", full FAQ
+accordion combining the Home FAQ (rule 6g) with 5 additional
+[PLACEHOLDER] Q&A pairs, FAQPage JSON-LD, final CTA + footer.
+
+=====================================================================
+9. BUILD ORDER — work through these batches in sequence
+=====================================================================
+PART A is its own checkpoint, already described at the top of this
+document — build it first, verify it against section 0, then start here.
+
+Batch 1 — SEO/AEO/GEO plumbing: prerendering step (rule 4), llms.txt
+(rule 7h), sitewide Organization/ProfessionalService JSON-LD if not
+already added with Home.
+Batch 2 — Core pages: About Us (8.1), Contact Us (8.29), Pricing (8.28).
+Batch 3 — Team: build the Team grid page and the Team member leaf
+template together (8.2) — this is a two page pattern like the service
+leaf templates, do not build the grid without the profile template or
+every card will link to a dead route.
+Batch 4 — Services hubs only: Services Hub with the TabExplorer (8.3),
+Web Development (8.4), Mobile App Development (8.6), Software
+Development (8.8), Frontend (8.9), Backend (8.11), Database Solutions
+(8.13), Cloud Solutions (8.15), AI Solutions (8.17), Digital Marketing
+(8.19).
+Batch 5 — Leaf template components + full data files: build all 7 leaf
+templates (8.5, 8.7, 8.10, 8.12, 8.14, 8.16, 8.18, 8.20) and their data
+files once, verify the routing generates every row correctly.
+Batch 6 — Portfolio + Industries: Portfolio Hub (8.21), Portfolio
+Category Template (8.22), Industries (8.23).
+Batch 7 — Content pages: Blog (8.24), Blog Post Template (8.25), Careers
+(8.26), Testimonials (8.27).
+Batch 8 — Utility/legal: Privacy Policy, Terms and Conditions, Sitemap,
+FAQs (8.30).
+Batch 9 — Pass: check every internal link resolves (especially every
+Team card to its profile page), run every page through
+prefers-reduced-motion and mobile viewport, confirm the prerendered HTML
+for 3 sample routes actually contains the page's text content (view
+source, not devtools inspector), confirm the DiagonalPanel and
+CompareDiagram components render identically across every page that uses
+them rather than drifting into one off styles.
